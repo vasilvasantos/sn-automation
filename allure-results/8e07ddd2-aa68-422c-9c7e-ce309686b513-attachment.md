@@ -1,0 +1,411 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - navigation [ref=e5]:
+        - link "Go to home page" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Simplenight" [ref=e8]
+        - generic [ref=e9]:
+          - button "Order Lookup" [ref=e10] [cursor=pointer]
+          - button "Support" [ref=e11] [cursor=pointer]
+          - button "Language" [ref=e12] [cursor=pointer]:
+            - img [ref=e13]
+            - generic [ref=e15]: English (US)
+          - button "Currency" [ref=e16] [cursor=pointer]:
+            - generic [ref=e17]: USD
+          - link "Create an Account" [ref=e18] [cursor=pointer]:
+            - /url: /register
+          - link "Sign In" [ref=e19] [cursor=pointer]:
+            - /url: /login
+          - link "Cart" [ref=e20] [cursor=pointer]:
+            - /url: /cart
+            - img [ref=e22]
+            - generic [ref=e24]: Cart
+    - main [ref=e25]:
+      - generic [ref=e27]:
+        - generic [ref=e30]:
+          - navigation [ref=e31]:
+            - button "Hotels" [ref=e32] [cursor=pointer]:
+              - img [ref=e33]
+              - generic [ref=e36]: Hotels
+            - button "Flights" [ref=e37] [cursor=pointer]:
+              - img [ref=e38]
+              - generic [ref=e40]: Flights
+            - button "Car Rental" [ref=e41] [cursor=pointer]:
+              - img [ref=e42]
+              - generic [ref=e44]: Car Rental
+            - button "Transportation" [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+              - generic [ref=e48]: Transportation
+            - button "Things To Do" [ref=e49] [cursor=pointer]:
+              - img [ref=e50]
+              - generic [ref=e53]: Things To Do
+            - button "Shows & Events" [ref=e54] [cursor=pointer]:
+              - img [ref=e55]
+              - generic [ref=e57]: Shows & Events
+            - button "Dining" [ref=e58] [cursor=pointer]:
+              - img [ref=e59]
+              - generic [ref=e61]: Dining
+            - button "Parking" [ref=e62] [cursor=pointer]:
+              - img [ref=e63]
+              - generic [ref=e65]: Parking
+          - button [ref=e67] [cursor=pointer]:
+            - img [ref=e68]
+        - search [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e73]:
+              - generic [ref=e75] [cursor=pointer]:
+                - generic "Going to"
+                - textbox "Going to" [ref=e76]:
+                  - /placeholder: ""
+                  - text: Miami
+                - generic:
+                  - img
+              - separator [ref=e77]
+              - generic [ref=e79] [cursor=pointer]:
+                - generic "Select your dates" [ref=e80]: Dates
+                - textbox "Dates" [ref=e81]:
+                  - /placeholder: Select your dates
+                  - text: May 20 - May 22
+                - generic:
+                  - img
+              - separator [ref=e82]
+              - generic [ref=e84] [cursor=pointer]:
+                - generic "How many guests?" [ref=e85]: Travelers
+                - textbox "Travelers" [ref=e86]:
+                  - /placeholder: How many guests?
+                  - text: 1 Room, 2 Guests
+                - generic:
+                  - img
+                - img
+            - button "Search" [ref=e87] [cursor=pointer]
+      - generic [ref=e89]:
+        - generic [ref=e91]:
+          - generic [ref=e93]:
+            - generic [ref=e95]: "2"
+            - button "Filters" [ref=e96] [cursor=pointer]:
+              - generic [ref=e97]:
+                - img [ref=e99]
+                - generic [ref=e102]: Filters
+          - generic [ref=e104]: 303 results
+          - generic [ref=e105]:
+            - button "Map" [ref=e106] [cursor=pointer]:
+              - generic [ref=e107]:
+                - img [ref=e109]
+                - generic [ref=e112]: Map
+                - img [ref=e114]
+            - 'button "Sort By: Recommended" [ref=e116] [cursor=pointer]':
+              - generic [ref=e117]:
+                - img [ref=e119]
+                - generic [ref=e122]: "Sort By: Recommended"
+                - img [ref=e124]
+        - generic [ref=e126]:
+          - generic [ref=e128]:
+            - generic [ref=e130]:
+              - paragraph [ref=e131]: Search by Property Name
+              - separator [ref=e132]
+              - generic [ref=e135] [cursor=pointer]:
+                - generic "E.g Hilton"
+                - textbox [ref=e136]
+                - generic:
+                  - img
+            - generic [ref=e137]:
+              - generic [ref=e138]:
+                - generic [ref=e139]:
+                  - generic [ref=e140]: Price Range
+                  - button "Reset" [ref=e141] [cursor=pointer]:
+                    - generic [ref=e142]: Reset
+                  - button [ref=e143] [cursor=pointer]:
+                    - img [ref=e144]
+                - paragraph [ref=e146]: Total prices, including taxes and fees
+                - generic [ref=e148]:
+                  - generic [ref=e149]:
+                    - generic [ref=e150]: $100
+                    - generic [ref=e151]: $997
+                  - generic [ref=e154] [cursor=pointer]:
+                    - slider [ref=e156]
+                    - slider [ref=e157]
+              - generic [ref=e158]:
+                - generic [ref=e159]:
+                  - generic [ref=e160]: Star Rating
+                  - button [ref=e161] [cursor=pointer]:
+                    - img [ref=e162]
+                - generic [ref=e165]:
+                  - generic [ref=e166]:
+                    - generic [ref=e167]:
+                      - radio "0"
+                      - img [ref=e170] [cursor=pointer]
+                      - radio "1" [checked]
+                      - img [ref=e174] [cursor=pointer]
+                    - generic [ref=e176]:
+                      - radio "2"
+                      - img [ref=e179] [cursor=pointer]
+                    - generic [ref=e181]:
+                      - radio "3"
+                      - img [ref=e184] [cursor=pointer]
+                    - generic [ref=e186]:
+                      - radio "4"
+                      - img [ref=e189] [cursor=pointer]
+                    - generic [ref=e191]:
+                      - radio "5"
+                      - img [ref=e194] [cursor=pointer]
+                  - paragraph [ref=e196]: 1+ Stars
+              - generic [ref=e197]:
+                - generic [ref=e198]:
+                  - generic [ref=e199]: Guest Score
+                  - button "Reset" [ref=e200] [cursor=pointer]:
+                    - generic [ref=e201]: Reset
+                  - button [ref=e202] [cursor=pointer]:
+                    - img [ref=e203]
+                - generic [ref=e206]:
+                  - checkbox "Excellent (9+)" [ref=e207] [cursor=pointer]:
+                    - checkbox "Excellent (9+)" [ref=e209]
+                    - generic [ref=e210]: Excellent (9+)
+                  - checkbox "Very Good (7+)" [ref=e211] [cursor=pointer]:
+                    - generic [ref=e212]:
+                      - checkbox "Very Good (7+)" [checked] [ref=e213]
+                      - img [ref=e214]
+                    - generic [ref=e216]: Very Good (7+)
+                  - checkbox "Good (5+)" [ref=e217] [cursor=pointer]:
+                    - checkbox "Good (5+)" [ref=e219]
+                    - generic [ref=e220]: Good (5+)
+                  - checkbox "Average (5-)" [ref=e221] [cursor=pointer]:
+                    - checkbox "Average (5-)" [ref=e223]
+                    - generic [ref=e224]: Average (5-)
+                  - checkbox "All" [ref=e225] [cursor=pointer]:
+                    - checkbox "All" [ref=e227]
+                    - generic [ref=e228]: All
+              - generic [ref=e229]:
+                - generic [ref=e230]:
+                  - generic [ref=e231]: Search Area
+                  - button "Reset" [ref=e232] [cursor=pointer]:
+                    - generic [ref=e233]: Reset
+                  - button [ref=e234] [cursor=pointer]:
+                    - img [ref=e235]
+                - generic [ref=e238]:
+                  - slider [ref=e243] [cursor=pointer]
+                  - generic [ref=e244]: 41.8 mi
+              - generic [ref=e245]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]: Property Brand
+                  - button "Reset" [ref=e248] [cursor=pointer]:
+                    - generic [ref=e249]: Reset
+                  - button [ref=e250] [cursor=pointer]:
+                    - img [ref=e251]
+                - generic [ref=e254]:
+                  - checkbox "Aka Hotels" [ref=e255] [cursor=pointer]:
+                    - checkbox "Aka Hotels" [ref=e257]
+                    - generic [ref=e258]: Aka Hotels
+                  - checkbox "Accor" [ref=e259] [cursor=pointer]:
+                    - checkbox "Accor" [ref=e261]
+                    - generic [ref=e262]: Accor
+                  - checkbox "Avid Hotels" [ref=e263] [cursor=pointer]:
+                    - checkbox "Avid Hotels" [ref=e265]
+                    - generic [ref=e266]: Avid Hotels
+                  - checkbox "Best Western" [ref=e267] [cursor=pointer]:
+                    - checkbox "Best Western" [ref=e269]
+                    - generic [ref=e270]: Best Western
+                  - checkbox "Best Western Plus" [ref=e271] [cursor=pointer]:
+                    - checkbox "Best Western Plus" [ref=e273]
+                    - generic [ref=e274]: Best Western Plus
+                  - checkbox "Best Western Signature Collection" [ref=e275] [cursor=pointer]:
+                    - checkbox "Best Western Signature Collection" [ref=e277]
+                    - generic [ref=e278]: Best Western Signature Collection
+                  - checkbox "Candlewood Suites" [ref=e279] [cursor=pointer]:
+                    - checkbox "Candlewood Suites" [ref=e281]
+                    - generic [ref=e282]: Candlewood Suites
+                  - checkbox "Choice" [ref=e283] [cursor=pointer]:
+                    - checkbox "Choice" [ref=e285]
+                    - generic [ref=e286]: Choice
+                  - checkbox "Choice Hotels International" [ref=e287] [cursor=pointer]:
+                    - checkbox "Choice Hotels International" [ref=e289]
+                    - generic [ref=e290]: Choice Hotels International
+                  - checkbox "Comfort Suites" [ref=e291] [cursor=pointer]:
+                    - checkbox "Comfort Suites" [ref=e293]
+                    - generic [ref=e294]: Comfort Suites
+                  - button "Show More" [ref=e295] [cursor=pointer]:
+                    - paragraph [ref=e296]: Show More
+              - generic [ref=e297]:
+                - generic [ref=e298]:
+                  - generic [ref=e299]: Amenities
+                  - button "Reset" [ref=e300] [cursor=pointer]:
+                    - generic [ref=e301]: Reset
+                  - button [ref=e302] [cursor=pointer]:
+                    - img [ref=e303]
+                - generic [ref=e306]:
+                  - checkbox "Accessibility" [ref=e307] [cursor=pointer]:
+                    - checkbox "Accessibility" [ref=e309]
+                    - generic [ref=e310]: Accessibility
+                  - checkbox "Air Conditioning" [ref=e311] [cursor=pointer]:
+                    - checkbox "Air Conditioning" [ref=e313]
+                    - generic [ref=e314]: Air Conditioning
+                  - checkbox "Bbq Grill/fireplace" [ref=e315] [cursor=pointer]:
+                    - checkbox "Bbq Grill/fireplace" [ref=e317]
+                    - generic [ref=e318]: Bbq Grill/fireplace
+                  - checkbox "Babysitting/child Care" [ref=e319] [cursor=pointer]:
+                    - checkbox "Babysitting/child Care" [ref=e321]
+                    - generic [ref=e322]: Babysitting/child Care
+                  - checkbox "Beachfront/waterfront" [ref=e323] [cursor=pointer]:
+                    - checkbox "Beachfront/waterfront" [ref=e325]
+                    - generic [ref=e326]: Beachfront/waterfront
+                  - checkbox "Bike Tours/rent" [ref=e327] [cursor=pointer]:
+                    - checkbox "Bike Tours/rent" [ref=e329]
+                    - generic [ref=e330]: Bike Tours/rent
+                  - checkbox "Breakfast" [ref=e331] [cursor=pointer]:
+                    - checkbox "Breakfast" [ref=e333]
+                    - generic [ref=e334]: Breakfast
+                  - checkbox "Business Facilities" [ref=e335] [cursor=pointer]:
+                    - checkbox "Business Facilities" [ref=e337]
+                    - generic [ref=e338]: Business Facilities
+                  - checkbox "Cleaning & Housekeeping" [ref=e339] [cursor=pointer]:
+                    - checkbox "Cleaning & Housekeeping" [ref=e341]
+                    - generic [ref=e342]: Cleaning & Housekeeping
+                  - checkbox "Dining and Catering" [ref=e343] [cursor=pointer]:
+                    - checkbox "Dining and Catering" [ref=e345]
+                    - generic [ref=e346]: Dining and Catering
+                  - button "Show More" [ref=e347] [cursor=pointer]:
+                    - paragraph [ref=e348]: Show More
+          - generic [ref=e349]:
+            - generic [ref=e354]:
+              - region "Map" [ref=e355]
+              - generic [ref=e356]:
+                - generic [ref=e359]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Kompose Boutique Hotel Miami Airport" [ref=e361] [cursor=pointer]:
+                          - generic [ref=e363]:
+                            - img [ref=e365]
+                            - generic [ref=e367]: $291
+                        - button "Tru by Hilton Miami West Brickell" [ref=e368] [cursor=pointer]:
+                          - generic [ref=e370]:
+                            - img [ref=e372]
+                            - generic [ref=e374]: $287
+                        - button "Hampton Inn & Suites Miami / Brickell-Downtown" [ref=e375] [cursor=pointer]:
+                          - generic [ref=e377]:
+                            - img [ref=e379]
+                            - generic [ref=e381]: $517
+                        - button "Fortune House Hotel Suites" [ref=e382] [cursor=pointer]:
+                          - generic [ref=e384]:
+                            - img [ref=e386]
+                            - generic [ref=e388]: $419
+                        - button "InterContinental Miami by IHG" [ref=e389] [cursor=pointer]:
+                          - generic [ref=e391]:
+                            - img [ref=e393]
+                            - generic [ref=e395]: $485
+                        - button "Hotel AKA Brickell" [ref=e396] [cursor=pointer]:
+                          - generic [ref=e398]:
+                            - img [ref=e400]
+                            - generic [ref=e402]: $634
+                        - button "Hyatt Centric Brickell Miami" [ref=e403] [cursor=pointer]:
+                          - generic [ref=e405]:
+                            - img [ref=e407]
+                            - generic [ref=e409]: $574
+                        - button "Novotel Miami Brickell" [ref=e410] [cursor=pointer]:
+                          - generic [ref=e412]:
+                            - img [ref=e414]
+                            - generic [ref=e416]: $594
+                        - button "Eurostars Langford" [ref=e417] [cursor=pointer]:
+                          - generic [ref=e419]:
+                            - img [ref=e421]
+                            - generic [ref=e423]: $360
+                        - button "The Elser Hotel Miami" [ref=e424] [cursor=pointer]:
+                          - generic [ref=e426]:
+                            - img [ref=e428]
+                            - generic [ref=e430]: $577
+                        - button "Casa SOBE" [ref=e431] [cursor=pointer]:
+                          - generic [ref=e433]:
+                            - img [ref=e435]
+                            - generic [ref=e437]: $441
+                        - button "SLS LUX Brickell" [ref=e438] [cursor=pointer]:
+                          - generic [ref=e440]:
+                            - img [ref=e442]
+                            - generic [ref=e444]: $767
+                        - button "Homewood Suites by Hilton Miami Downtown / Brickell" [ref=e445] [cursor=pointer]:
+                          - generic [ref=e447]:
+                            - img [ref=e449]
+                            - generic [ref=e451]: $428
+                        - button "Atwell Suites Miami Brickell by IHG" [ref=e452] [cursor=pointer]:
+                          - generic [ref=e454]:
+                            - img [ref=e456]
+                            - generic [ref=e458]: $639
+                        - button "Arlo Wynwood Miami" [ref=e459] [cursor=pointer]:
+                          - generic [ref=e461]:
+                            - img [ref=e463]
+                            - generic [ref=e465]: $311
+                        - button "Hotel Indigo Miami Brickell by IHG" [ref=e466] [cursor=pointer]:
+                          - generic [ref=e468]:
+                            - img [ref=e470]
+                            - generic [ref=e472]: $446
+                        - button "The Link Hotel South Beach" [ref=e473] [cursor=pointer]:
+                          - generic [ref=e475]:
+                            - img [ref=e477]
+                            - generic [ref=e479]: $569
+                        - button "Donatella Boutique Hotel & Restaurant" [ref=e480] [cursor=pointer]:
+                          - generic [ref=e482]:
+                            - img [ref=e484]
+                            - generic [ref=e486]: $737
+                        - button "Comfort Inn & Suites Downtown Brickell - Port of Miami" [ref=e487] [cursor=pointer]:
+                          - generic [ref=e489]:
+                            - img [ref=e491]
+                            - generic [ref=e493]: $437
+                        - button "Hampton Inn & Suites Miami Wynwood Design District" [ref=e494] [cursor=pointer]:
+                          - generic [ref=e496]:
+                            - img [ref=e498]
+                            - generic [ref=e500]: $407
+                        - button "Hilton Miami Downtown" [ref=e501] [cursor=pointer]:
+                          - generic [ref=e503]:
+                            - img [ref=e505]
+                            - generic [ref=e507]: $499
+                        - button "The Grayson Miami Downtown" [ref=e508] [cursor=pointer]:
+                          - generic [ref=e510]:
+                            - img [ref=e512]
+                            - generic [ref=e514]: $334
+                        - button "Extended Stay America Premier Suites Miami Downtown Brickell" [ref=e515] [cursor=pointer]:
+                          - generic [ref=e517]:
+                            - img [ref=e519]
+                            - generic [ref=e521]: $418
+                        - button "Gale Miami Hotel and Residences" [ref=e522] [cursor=pointer]:
+                          - generic [ref=e524]:
+                            - img [ref=e526]
+                            - generic [ref=e528]: $653
+                - iframe [ref=e531]:
+                  
+            - button "Load More" [ref=e533] [cursor=pointer]:
+              - generic [ref=e535]: Load More
+    - contentinfo [ref=e536]:
+      - generic [ref=e538]:
+        - generic [ref=e540]:
+          - generic [ref=e541]: © 2025 Simplenight
+          - generic [ref=e542]: Book Everything, Anywhere.®
+          - generic [ref=e543]: Global Experience Platform®
+          - generic [ref=e544]: GEP®
+        - generic [ref=e546]:
+          - generic [ref=e547]: Support
+          - link "customersupport@simplenight.com" [ref=e548] [cursor=pointer]:
+            - /url: mailto:customersupport@simplenight.com
+          - link "+1 (888) 884-6932" [ref=e549] [cursor=pointer]:
+            - /url: tel:+1(888)8846932
+        - generic [ref=e551]:
+          - generic [ref=e552]: Terms and Privacy
+          - link "Terms of Service" [ref=e553] [cursor=pointer]:
+            - /url: /terms
+          - link "Privacy Policy" [ref=e554] [cursor=pointer]:
+            - /url: /privacy
+        - generic [ref=e556]:
+          - generic [ref=e557]: Follow Us
+          - generic [ref=e558]:
+            - link "X/Twitter" [ref=e559] [cursor=pointer]:
+              - /url: https://x.com/simplenight
+              - img [ref=e560]
+            - link "Facebook" [ref=e562] [cursor=pointer]:
+              - /url: https://facebook.com/simplenight
+              - img [ref=e563]
+            - link "LinkedIn" [ref=e565] [cursor=pointer]:
+              - /url: https://linkedin.com/company/simplenight
+              - img [ref=e566]
+  - alert [ref=e568]: Simplenight
+```

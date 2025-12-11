@@ -1,0 +1,163 @@
+# Page snapshot
+
+```yaml
+- generic:
+  - generic:
+    - generic:
+      - banner:
+        - navigation:
+          - link:
+            - /url: /
+            - img
+          - generic:
+            - generic:
+              - button:
+                - img
+                - generic:
+                  - paragraph: $
+              - link:
+                - /url: /profile
+                - img
+              - link:
+                - /url: /cart
+                - generic:
+                  - img
+      - main:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - navigation:
+                    - link:
+                      - /url: /home/hotels
+                      - img
+                      - generic: Hotels
+                    - link:
+                      - /url: /home/flights
+                      - img
+                      - generic: Flights
+                    - link:
+                      - /url: /home/car-rental
+                      - img
+                      - generic: Car Rental
+                    - link:
+                      - /url: /home/transportation
+                      - img
+                      - generic: Transportation
+                    - link:
+                      - /url: /home/things-to-do
+                      - img
+                      - generic: Things To Do
+                    - link:
+                      - /url: /home/shows-events
+                      - img
+                      - generic: Shows & Events
+                    - link:
+                      - /url: /home/dining
+                      - img
+                      - generic: Dining
+                    - link:
+                      - /url: /home/parking
+                      - img
+                      - generic: Parking
+            - search:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Going to
+                    - button: Miami
+                    - generic:
+                      - img
+                  - separator
+                  - generic:
+                    - generic: Dates
+                    - button: May 20 - May 22
+                    - generic:
+                      - img
+                  - separator
+                  - generic:
+                    - generic: Travelers
+                    - button [expanded]: 1 Room, 2 Guests
+                    - generic:
+                      - img
+                    - img
+                - button: Search
+          - generic:
+            - generic:
+              - img
+            - heading [level=1]: Book Everything, Anywhere.®
+      - contentinfo:
+        - generic:
+          - generic:
+            - generic:
+              - generic: Support
+              - link:
+                - /url: mailto:customersupport@simplenight.com
+                - text: customersupport@simplenight.com
+              - link:
+                - /url: tel:+1(888)8846932
+                - text: +1 (888) 884-6932
+          - generic:
+            - generic:
+              - generic: Terms and Privacy
+              - link:
+                - /url: /terms
+                - text: Terms of Service
+              - link:
+                - /url: /privacy
+                - text: Privacy Policy
+          - generic:
+            - generic:
+              - generic: © 2025 Simplenight
+              - generic: Book Everything, Anywhere.®
+              - generic: Global Experience Platform®
+              - generic: GEP®
+          - generic:
+            - generic:
+              - generic: Follow Us
+              - generic:
+                - link:
+                  - /url: https://x.com/simplenight
+                  - img
+                - link:
+                  - /url: https://facebook.com/simplenight
+                  - img
+                - link:
+                  - /url: https://linkedin.com/company/simplenight
+                  - img
+  - generic:
+    - alert
+  - dialog [active] [ref=e1]:
+    - button [ref=e4] [cursor=pointer]:
+      - img [ref=e5]
+    - generic [ref=e9]:
+      - heading "Room 1" [level=4] [ref=e10]
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - paragraph [ref=e13]: Adults
+          - generic [ref=e14]: Ages 18+
+        - generic [ref=e15]:
+          - button "Remove Adult" [disabled] [ref=e16]:
+            - img [ref=e17]
+          - paragraph [ref=e18]: "1"
+          - button "Add Adult" [ref=e19] [cursor=pointer]:
+            - img [ref=e20]
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - paragraph [ref=e23]: Children
+          - generic [ref=e24]: Ages 2 to 17
+        - generic [ref=e25]:
+          - button "Remove Child" [ref=e26] [cursor=pointer]:
+            - img [ref=e27]
+          - paragraph [ref=e28]: "1"
+          - button "Add Child" [ref=e29] [cursor=pointer]:
+            - img [ref=e30]
+      - generic [ref=e31]:
+        - img [ref=e32]
+        - paragraph [ref=e34]: Please provide the ages of children.
+      - generic [ref=e36] [cursor=pointer]:
+        - generic "Child 1 Age"
+        - button "1" [ref=e37]
+        - img
+```
